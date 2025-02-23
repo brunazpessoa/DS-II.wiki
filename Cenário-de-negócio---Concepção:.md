@@ -1,7 +1,4 @@
-
-# TG1 - Cenário de negócio, concepção do sistema e modelo de caso de uso 
-## Cenário de negócio / Concepção: 
-### SISTEMA DE AGENDAMENTO DE EXAMES ONLINE
+# SISTEMA DE AGENDAMENTO DE EXAMES ONLINE
 
 1. O problema ou oportunidade percebida;
 Foi percebido pelo nosso grupo uma enorme dificuldade das pessoas/pacientes em agendar seus exames
@@ -13,7 +10,8 @@ Tendo em vista essa problemática, queremos criar um sistema que facilite as pes
 
 O sistema de agendamento de exames será uma plataforma digital, podendo ter sua versão site e app e permitirá que seus usuários marquem seus exames médicos de forma rápida, prática e sucinta. O sistema disponibilizará uma lista de exames, em quais laboratórios ele estará disponível, suas respectivas datas e horários, permitindo o agendamento, cancelamento, reagendamento, consulta de exames passados e um calendário de lembrete de exames marcados. Para o agendamento, além de procurar na lista de exames o paciente poderá também anexar a foto do seu pedido médico que de forma automatizada o aplicativo achará seu exame. 
 
-4. 
+4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto.
+
 Clientes - hospitais e laboratórios 
 
 Usuários - pessoas/pacientes que precisam agendar exames 
