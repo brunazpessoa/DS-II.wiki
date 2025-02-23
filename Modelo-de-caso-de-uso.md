@@ -20,8 +20,9 @@ Laboratório:
 * Validar disponibilidade
 
 
-2. Descrição resumida dos casos de uso
+**2. Descrição resumida dos casos de uso**
 
+________________________________________
 
 **Paciente:**
 
