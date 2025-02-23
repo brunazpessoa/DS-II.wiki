@@ -4,7 +4,7 @@
 
 Foi percebido pelo nosso grupo uma enorme dificuldade das pessoas/pacientes em agendar seus exames
 
-**2.A razão ou justificativa para esta demanda; **
+**2.A razão ou justificativa para esta demanda;**
 
 Tendo em vista essa problemática, queremos criar um sistema que facilite as pessoas a terem acesso a informações sobre disponibilidade de exames e seus preparos e acabar de vez com o longo tempo enfrentado em filas de esperas presenciais e por telefone.
 
