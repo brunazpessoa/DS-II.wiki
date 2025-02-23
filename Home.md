@@ -1,1 +1,1 @@
-Welcome to the DS-II wiki!
+Acesse o projeto através das abas ao lado.
