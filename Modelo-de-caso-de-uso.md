@@ -68,12 +68,12 @@ O laboratório confirma a disponibilidade dos exames em tempo real, atualizando 
 
 ________________________________________
 
-## Descrever 1 caso de uso crítico/mais importante do sistema de forma completa; 
+## 3.Descrever 1 caso de uso crítico/mais importante do sistema de forma completa; 
 
 [especificacao_caso_de_uso_aula.xlsx](https://github.com/user-attachments/files/18933568/especificacao_caso_de_uso_aula.xlsx)
 
 
-## Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1. 
+## 4.Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1. 
 
 
 [CasoDeUsoResumido.drawio.pdf](https://github.com/user-attachments/files/18933592/CasoDeUsoResumido.drawio.pdf)
