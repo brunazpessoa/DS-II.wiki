@@ -24,8 +24,6 @@ Laboratório:
 
 ________________________________________
 
-**Casos de Uso Resumidos**  
-
 1. **Agendar exames**  
    **Ator:** Paciente  
    **Sistema:** Exibe opções de exames e horários disponíveis.  
