@@ -24,56 +24,62 @@ Laboratório:
 
 ________________________________________
 
-**Paciente:**
+**Casos de Uso Resumidos**  
 
-* Agendar exames:
+1. **Agendar exames**  
+   **Ator:** Paciente  
+   **Sistema:** Exibe opções de exames e horários disponíveis.  
+   **Ator:** Seleciona exame e horário desejado.  
+   **Sistema:** Confirma agendamento.  
 
-O paciente seleciona o exame desejado, escolhe o laboratório, a data e o horário disponíveis. O sistema também oferece a opção de enviar uma foto do pedido médico para identificar automaticamente os exames a serem marcados.
+2. **Consultar exames**  
+   **Ator:** Paciente  
+   **Sistema:** Exibe lista de exames realizados.  
+   **Ator:** Seleciona exame para visualizar resultados.  
+   **Sistema:** Exibe detalhes do exame.  
 
-* Consultar exames:
+3. **Cancelar exames**  
+   **Ator:** Paciente  
+   **Sistema:** Exibe lista de exames agendados.  
+   **Ator:** Seleciona exame para cancelamento.  
+   **Sistema:** Confirma cancelamento e remove agendamento.  
 
-O paciente acessa uma lista de exames já agendados, podendo visualizar informações como local, data, horário e instruções de preparo.
+4. **Gerenciar pacientes**  
+   **Ator:** Administrador  
+   **Sistema:** Exibe lista de pacientes cadastrados.  
+   **Ator:** Adiciona, edita ou remove pacientes.  
+   **Sistema:** Confirma operação e atualiza registros.  
 
-* Cancelar exames:
+5. **Gerenciar exames**  
+   **Ator:** Administrador  
+   **Sistema:** Exibe lista de exames disponíveis.  
+   **Ator:** Adiciona, edita ou remove exames.  
+   **Sistema:** Confirma operação e atualiza registros.  
 
-O paciente pode cancelar um exame previamente agendado com antecedência, liberando o horário para outros usuários.
+6. **Manutenção do sistema**  
+   **Ator:** Administrador  
+   **Sistema:** Exibe opções de configuração e status do sistema.  
+   **Ator:** Realiza ajustes e manutenções.  
+   **Sistema:** Aplica alterações e confirma sucesso.  
 
-________________________________________
+7. **Fornecer exames**  
+   **Ator:** Laboratório  
+   **Sistema:** Exibe lista de exames solicitados.  
+   **Ator:** Realiza procedimentos e insere resultados.  
+   **Sistema:** Atualiza status do exame e disponibiliza para consulta.  
 
-Administrador:
-
-* Gerenciar pacientes:
-
-O administrador pode adicionar, atualizar ou remover informações de cadastro dos pacientes, garantindo a integridade dos dados.
-
-* Gerenciar exames:
-
-O administrador pode adicionar novos exames ao sistema, configurar a disponibilidade por laboratório, e atualizar detalhes como horários e requisitos.
-
-* Manutenção do sistema:
-
-Responsável por garantir o bom funcionamento da plataforma, realizando atualizações e corrigindo erros que possam afetar a experiência do usuário.
-
-________________________________________
-
-Laboratório:
-
-* Fornecer exames:
-
-O laboratório disponibiliza informações sobre os exames oferecidos, incluindo datas e horários disponíveis para marcação.
-
-* Validar disponibilidade:
-
-O laboratório confirma a disponibilidade dos exames em tempo real, atualizando o sistema sempre que houver alterações na agenda.
-
+8. **Validar disponibilidade**  
+   **Ator:** Laboratório  
+   **Sistema:** Exibe agenda de exames.  
+   **Ator:** Confirma disponibilidade ou sugere alteração.  
+   **Sistema:** Atualiza status da disponibilidade.  
 ________________________________________
 
 ## 3.Descrever 1 caso de uso crítico/mais importante do sistema de forma completa; 
 
-[especificacao_caso_de_uso_aula.xlsx](https://github.com/user-attachments/files/18933568/especificacao_caso_de_uso_aula.xlsx)
+
 
 
 ## 4.Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1. 
 
-
-[CasoDeUsoResumido.drawio.pdf](https://github.com/user-attachments/files/18933592/CasoDeUsoResumido.drawio.pdf)
+[CasoDeUsoAgendarExame.drawio.pdf](https://github.com/user-attachments/files/19254299/CasoDeUsoAgendarExame.drawio.pdf)
