@@ -19,10 +19,9 @@ Laboratório:
 * Fornecer exames
 * Validar disponibilidade
 
+________________________________________
 
 ## **2. Descrição resumida dos casos de uso**
-
-________________________________________
 
 1. **Agendar exames**  
    **Ator:** Paciente  
@@ -75,8 +74,9 @@ ________________________________________
 
 ## 3.Descrever 1 caso de uso crítico/mais importante do sistema de forma completa; 
 
+[especificacao_caso_de_uso_aula (1).xlsx](https://github.com/user-attachments/files/19275487/especificacao_caso_de_uso_aula.1.xlsx)
 
-
+________________________________________
 
 ## 4.Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1. 
 
