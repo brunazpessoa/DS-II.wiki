@@ -38,8 +38,6 @@
 
 ## Regras do negócio
 
-REGRAS DE NEGÓCIO – SISTEMA DE AGENDAMENTO ONLINE
-
 1. Cadastro e Acesso
  • Apenas hospitais, laboratórios e usuários autenticados podem acessar o sistema.
  • O cadastro de hospitais e laboratórios deve ser aprovado por um administrador antes da ativação.
