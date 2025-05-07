@@ -1,3 +1,10 @@
+# Especificação de Requisitos (com base nos comentários na aba "Issues") - 07.05.2025:
+[Especificação de Requisitos.pdf](https://github.com/user-attachments/files/20087819/Especificacao.de.Requisitos.pdf)
+
+***
+
+# Parte realizada antes dos comentários na aba "Issues":
+
 ## Requisitos do sistema
 
 1. O sistema deve permitir o cadastro de novos hospitais, laboratórios e usuários.
@@ -14,6 +21,7 @@
 
 
 ***
+
 
 ## Requisitos funcionais baseados no caso de uso
 [Requeisitos Funcionais - Caso de Uso.pdf](https://github.com/user-attachments/files/19523515/Requeisitos.Funcionais.-.Caso.de.Uso.pdf)
@@ -32,7 +40,6 @@
 4. O sistema deve seguir diretrizes de acessibilidade para atender todo o público, incluindo pessoas com baixa visão, cegueira total, surdez e deficiências cognitivas.
 5. O tempo de resposta do sistema não deve ultrapassar 4 segundos.
 6. O retorno da busca nos campos de pesquisa não pode demorar mais que 2 segundos.
-
 
 ***
 
