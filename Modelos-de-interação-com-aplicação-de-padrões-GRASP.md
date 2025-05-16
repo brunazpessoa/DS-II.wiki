@@ -14,7 +14,7 @@ A seguir, temos o item "b", com o diagrama de sequência.
 Por fim, mapeamos os padrões GRASP que foram utilizados:
 
 * Criador:
-I> dentificação: Laboratorio cria Exame
+> Identificação: Laboratorio cria Exame
 > Justificativa: O Laboratorio invoca criarExame(), sendo responsável pela criação do objeto Exame. Isso segue o princípio do Criador, onde a classe que > possui ou usa fortemente a instância é quem a cria.
 
 * Especialista da informação: 
