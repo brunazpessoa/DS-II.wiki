@@ -32,9 +32,9 @@ Por fim, mapeamos os padrões GRASP que foram utilizados:
 5. Alta Coesão
 > - Identificação: Cada classe tem uma responsabilidade clara e possui alta coesão, pois lidão apenas com responsabildiaades que estão diretamente relacionadas. 
 > - Justificativa: Cada participante do diagrama realiza tarefas específicas:
-- Interface: solicita serviços.
-- Laboratorio: coordena o processo.
-- Agenda: fornece horários.
-- Exame: representa o exame criado.
+> - Interface: solicita serviços.
+> - Laboratorio: coordena o processo.
+> - Agenda: fornece horários.
+> - Exame: representa o exame criado.
 
 
