@@ -16,4 +16,6 @@ O gerenciador de exames precisa acessar dados sobre os exames. O SGBD possui ess
 ## Gerenciador de agenda – SGBD
 O gerenciador de agenda precisa acessar a agenda do hospital. O SGBD possui os dados da agenda.
 
+##
+
 ![Imagem do WhatsApp de 2025-05-19 à(s) 00 37 42_8a66e881](https://github.com/user-attachments/assets/9023ae4f-77d9-4880-b9b2-b6e4b5f94623)
