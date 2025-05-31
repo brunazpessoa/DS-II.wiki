@@ -1,0 +1,1 @@
+# Arquitetura do sistema de gerenciamento de exames
